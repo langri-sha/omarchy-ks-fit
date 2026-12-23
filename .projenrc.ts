@@ -46,7 +46,7 @@ const project = new Project({
         serde_json: '1.0.151',
         thiserror: '2.0.21',
         tokio: {
-          version: '1.53.2',
+          version: '1.55.0',
           features: [
             'io-std',
             'io-util',
