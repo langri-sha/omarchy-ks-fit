@@ -18,7 +18,7 @@ const project = new Project({
     homepage: 'https://github.com/langri-sha/omarchy-ks-fit#readme',
     license: 'MIT',
     licensed: true,
-    minNodeVersion: '24.22.1',
+    minNodeVersion: '26.15.0',
     repository: 'langri-sha/omarchy-ks-fit',
     type: 'module',
 
