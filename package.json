@@ -35,9 +35,9 @@
   "devDependencies": {
     "@langri-sha/lint-staged": "0.9.11",
     "@langri-sha/prettier": "0.4.11",
-    "@langri-sha/projen-project": "0.57.1",
+    "@langri-sha/projen-project": "0.58.1",
     "husky": "9.1.7",
-    "lint-staged": "17.7.0",
+    "lint-staged": "17.7.1",
     "prettier": "3.9.9",
     "projen": "0.104.1"
   },
