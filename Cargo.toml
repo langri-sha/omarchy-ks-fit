@@ -34,7 +34,7 @@ members = [ "daemon" ]
     features = [ "derive" ]
 
     [workspace.dependencies.tokio]
-    version = "1.53.2"
+    version = "1.55.0"
     features = [
   "io-std",
   "io-util",
