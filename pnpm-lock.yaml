@@ -304,8 +304,8 @@ packages:
     engines: {node: '>=22.22.1'}
     hasBin: true
 
-  lru-cache@11.6.6:
-    resolution: {integrity: sha512-Heyr7jU6mBSH7OHibrSrq9YqnGbWmIoYpJgGwhht+5bKBRHK1yPNf/OFk+1MnWTewID1IoALBqctcte5zvu/Kw==}
+  lru-cache@11.6.8:
+    resolution: {integrity: sha512-i5hM0ZXY5JtjWdztpdosleuUR+K6aeGoSVFH/Z7lDjIqUnnBtE/2HtDUvlunLvWM1o/iGRUmjzV6mN1iDgtCyA==}
     engines: {node: 20 || >=22}
 
   picomatch@4.0.7:
@@ -579,7 +579,7 @@ snapshots:
 
   hosted-git-info@10.1.1:
     dependencies:
-      lru-cache: 11.6.6
+      lru-cache: 11.6.8
 
   husky@9.1.7: {}
 
@@ -591,7 +591,7 @@ snapshots:
     optionalDependencies:
       yaml: 2.9.1
 
-  lru-cache@11.6.6: {}
+  lru-cache@11.6.8: {}
 
   picomatch@4.0.7: {}
 
